@@ -1,0 +1,352 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nishant Creation | Beauty & Cosmetics Store</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif;
+}
+
+body{
+background:#faf7f8;
+color:#333;
+line-height:1.6;
+}
+
+header{
+background:linear-gradient(135deg,#ff4f81,#ff9ab5);
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:500;
+}
+
+.hero{
+height:80vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.4)),
+url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1400&q=80');
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:20px;
+max-width:700px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:14px 30px;
+background:#ff4f81;
+color:white;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+}
+
+.section{
+padding:70px 8%;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:40px;
+font-size:36px;
+color:#ff4f81;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card img{
+width:100%;
+height:260px;
+object-fit:cover;
+}
+
+.card-body{
+padding:20px;
+}
+
+.price{
+color:#ff4f81;
+font-size:22px;
+font-weight:bold;
+margin:10px 0;
+}
+
+button{
+background:#ff4f81;
+border:none;
+padding:12px 20px;
+color:white;
+cursor:pointer;
+border-radius:5px;
+}
+
+.about{
+background:white;
+border-radius:15px;
+padding:30px;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.policy{
+background:white;
+padding:25px;
+margin-bottom:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,.05);
+}
+
+.contact-box{
+background:white;
+padding:30px;
+border-radius:15px;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:40px;
+}
+
+.cart{
+position:fixed;
+right:20px;
+bottom:20px;
+background:#ff4f81;
+color:white;
+padding:15px;
+border-radius:50px;
+font-weight:bold;
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:38px;
+}
+nav{
+display:none;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">Nishant Creation</div>
+<nav>
+<a href="#products">Products</a>
+<a href="#about">About</a>
+<a href="#policies">Policies</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>Beauty That Inspires Confidence</h1>
+<p>
+Premium cosmetics, skincare and beauty essentials for modern women.
+Quality products sourced from trusted manufacturers.
+</p>
+<a href="#products" class="btn">Shop Now</a>
+</div>
+</section>
+
+<section class="section" id="products">
+<h2 class="section-title">Featured Products</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=800&q=80">
+<div class="card-body">
+<h3>Luxury Matte Lipstick</h3>
+<p>Long lasting rich color.</p>
+<div class="price">₹499</div>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80">
+<div class="card-body">
+<h3>Vitamin C Face Serum</h3>
+<p>Brightens and nourishes skin.</p>
+<div class="price">₹799</div>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1625772452859-1c03d5bf1137?auto=format&fit=crop&w=800&q=80">
+<div class="card-body">
+<h3>Natural Face Wash</h3>
+<p>Gentle daily cleansing formula.</p>
+<div class="price">₹349</div>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=800&q=80">
+<div class="card-body">
+<h3>Beauty Care Kit</h3>
+<p>Complete skincare package.</p>
+<div class="price">₹1499</div>
+<button onclick="addToCart()">Add To Cart</button>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="about">
+<h2 class="section-title">About Us</h2>
+
+<div class="about">
+<p>
+Nishant Creation is an online beauty and cosmetics store dedicated to providing
+quality skincare, makeup and beauty essentials. Our goal is to offer genuine
+products, transparent pricing and excellent customer service.
+</p>
+<br>
+<p>
+Business Hours: Monday - Saturday, 10:00 AM to 7:00 PM IST
+</p>
+</div>
+</section>
+
+<section class="section" id="policies">
+
+<h2 class="section-title">Policies</h2>
+
+<div class="policy">
+<h3>Terms & Conditions</h3>
+<p>
+By using this website, customers agree to provide accurate information,
+follow applicable laws and use products as intended. Product availability,
+pricing and offers may change without notice.
+</p>
+</div>
+
+<div class="policy">
+<h3>Privacy Policy</h3>
+<p>
+Customer information is collected solely for order processing, customer
+support and service improvement. Personal information is not sold to
+third parties except when necessary for order fulfillment or legal compliance.
+</p>
+</div>
+
+<div class="policy">
+<h3>Refund & Cancellation Policy</h3>
+<p>
+Orders may be cancelled before dispatch. Refund requests for damaged or
+incorrect products should be raised within 48 hours of delivery with
+supporting images. Approved refunds are processed to the original payment
+method within applicable timelines.
+</p>
+</div>
+
+<div class="policy">
+<h3>Shipping & Delivery Policy</h3>
+<p>
+Orders are typically processed within 1-3 business days. Delivery timelines
+vary by location and courier partner availability.
+</p>
+</div>
+
+</section>
+
+<section class="section" id="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact-box">
+<p><strong>Business Name:</strong> Nishant Creation</p>
+<p><strong>Email:</strong> nishantkumar110412@gmail.com</p>
+<p><strong>Phone:</strong> +91 6204070170</p>
+<p><strong>Address:</strong> 1/104, roopnagar, near basera apartment, sonari, east singhbhum, jamshedpur, jharkhand, 831011</p>
+<p><strong>Customer Support:</strong> Monday - Saturday, 10 AM - 7 PM IST</p>
+</div>
+
+</section>
+
+<div class="cart">
+Cart: <span id="cartCount">0</span>
+</div>
+
+<footer>
+<p>© 2026 Nishant Creation. All Rights Reserved.</p>
+</footer>
+
+<script>
+let count=0;
+
+function addToCart(){
+count++;
+document.getElementById("cartCount").innerText=count;
+alert("Product added to cart");
+}
+</script>
+
+</body>
+</html>
+```
+\
